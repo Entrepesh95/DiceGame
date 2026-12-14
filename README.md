@@ -3,8 +3,7 @@
 A small browser game that rolls two dice on each page refresh and declares the
 winner (Player 1, Player 2, or a draw). Built while learning JavaScript and the DOM.
 
-<!-- Add a screenshot or GIF of a roll here -->
-<!-- ![Dice roll](screenshot.png) -->
+![Dice roll](https://github.com/Entrepesh95/DiceGame/blob/main/diceGame.png) 
 
 ## What it does
 - Generates two random dice rolls (1–6) on load
